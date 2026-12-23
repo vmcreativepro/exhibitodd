@@ -1,15 +1,37 @@
----
-layout: null
----
 # Exhibit Odd
 
-> Documented historical oddities, case files, court records, and animal stories with primary-source citations and full transcripts. Short-form video episodes (YouTube Shorts, Instagram Reels, Facebook Reels), each with a transcript, a source list and image credits on this site.
+> Documented historical oddities, case files, court records, and animal stories with primary-source citations and full transcripts.
 
-Channels: YouTube https://www.youtube.com/@exhibitoddfiles · Instagram https://www.instagram.com/exhibitoddfiles · Facebook https://www.facebook.com/exhibitoddfiles
+## Core Index
+- [Home](https://vmcreativepro.github.io/exhibitodd/)
+- [All items](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/)
+- [RSS feed](https://vmcreativepro.github.io/exhibitodd/feed.xml)
+- [Sitemap](https://vmcreativepro.github.io/exhibitodd/sitemap.xml)
 
-## Episodes
-{% assign all = site.stories | sort: "date" | reverse %}{% for s in all %}- [{{ s.title }}]({{ s.url | absolute_url }}): {{ s.summary | strip_newlines | truncate: 160 }}
-{% endfor %}
-## Feeds
-- [RSS]({{ '/feed.xml' | absolute_url }})
-- [Sitemap]({{ '/sitemap.xml' | absolute_url }})
+## Recent Items
+- [Jingle Bells Never Mentions Christmas (Published 1857)](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/jingle-bells-never-mentions-christmas-published-1857/): The most famous Christmas song of all was published in September 1857 as One Horse Open Sleigh. Its lyrics are about a sleigh ride, a race and a spill into a sn
+- [Santa's Real Canadian Postal Code Spells Ho Ho Ho](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/santas-real-canadian-postal-code-spells-ho-ho/): Canada Post gave Santa Claus an actual postal code, H0H 0H0. It reads like Ho Ho Ho, but the zeros are digits, which the postal code format requires. Letters to
+- [Rudolph Began as a Free Store Booklet in 1939](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/rudolph-began-free-store-booklet-1939/): Rudolph the Red-Nosed Reindeer began in 1939 as a giveaway for Montgomery Ward shoppers. The song that made him a household name came a decade later.
+- [The Sears Typo That Made NORAD Track Santa](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/sears-typo-made-norad-track-santa/): In 1955 a misprinted phone number in a Sears ad sent children's calls to a military air defense command in Colorado Springs. The colonel who answered chose to p
+- [How KFC Japan Created a Christmas Dinner in 1974](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/kfc-japan-created-christmas-dinner-1974/): In 1974, KFC Japan launched a national campaign called Kentucky for Christmas in a country with no widespread Christmas meal. Reports say the Christmas window n
+- [Galloping Gertie: What Really Broke the Bridge](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/galloping-gertie-really-broke-bridge/): The 1940 Tacoma Narrows Bridge is one of the most famous bridge failures in history, and much of what people say about it is wrong. Here is what the record show
+- [The Christmas Prank Behind Space's First Instruments](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/christmas-prank-behind-spaces-first-instruments/): In December 1965, two Gemini VI-A astronauts carried a tiny harmonica and some small bells into orbit. They played Jingle Bells for the Gemini VII crew after a 
+- [Intel's Pentium Division Flaw: The $475M Blunder](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/intels-pentium-division-flaw-475m-blunder/): In 1994, a math professor traced strange results to a flaw in Intel's Pentium chip. Intel's first answer made it worse, and the final charge came to $475 millio
+- [Who Sent the 2013 Montana Zombie Alert? Still Unknown](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/sent-2013-montana-zombie-alert-still-unknown/): In February 2013, a TV station in Montana and others elsewhere interrupted their programming with a fake emergency alert about the dead rising from their graves
+- [The Pig Put on Trial in Falaise, France (1386)](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pig-put-trial-falaise-france-1386/): In 1386 a court in Falaise, Normandy, reportedly put a sow through a formal criminal process. Here is what the surviving account says, and what is less certain.
+- [Larry the Cat: Stray Turned Chief Mouser at No. 10](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/larry-cat-stray-turned-chief-mouser-no-10/): In February 2011 a stray tabby from Battersea Dogs & Cats Home moved into 10 Downing Street with the unofficial-but-widely-used title Chief Mouser to the Cabine
+- [The Man Who Got Rich Selling Rocks as Pets](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/man-got-rich-selling-rocks-pets/): In 1975, an ad man joked that a rock was the perfect pet, then boxed up beach stones with a training manual. Within months he was widely reported to be a millio
+- [The Town Split by 20+ Borders Between Belgium and Holland](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/town-split-20-borders-between-belgium-holland/): Baarle-Nassau in the Netherlands and Baarle-Hertog in Belgium are tangled together so badly that borders run through streets and even houses. The story walks th
+- [Dead Sea Scrolls: Found While Chasing a Lost Goat?](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/dead-sea-scrolls-found-while-chasing-lost-goat/): In the winter of 1946–47 a Bedouin shepherd reportedly searching for a stray goat stumbled into a cave of ancient manuscripts. Most of what people repeat about 
+- [Büsingen: The German Village Inside Switzerland](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/b-singen-german-village-inside-switzerland/): Büsingen am Hochrhein is a German village with Switzerland on every side. Three common beliefs about it fall apart once you read the boundary record.
+- [Kaliningrad: Russia's Exclave Between Poland and Lithuania](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/kaliningrad-russias-exclave-between-poland-lithuania/): After 1945, the northern half of East Prussia came under Soviet control, and it was later made part of the Russian republic. When the USSR fell apart, it became
+- [Voynich Manuscript: The Book No One Can Read](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/voynich-manuscript-book-no-one-can-read/): A medieval book in an alphabet found nowhere else has resisted every codebreaker who tried it. Radiocarbon dating placed its vellum in the early 1400s, and the 
+- [Pearson v. Chung: The $54M Pants Lawsuit](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pearson-v-chung-54m-pants-lawsuit/): A D.C. administrative law judge sued a family dry cleaner for $54 million over a pair of pants. The D.C. Superior Court ruled against him in 2007.
+- [The Mets Pitcher Who Never Existed (1985 Hoax)](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/mets-pitcher-never-existed-1985-hoax/): In 1985, Sports Illustrated ran a feature on a mystery rookie who could throw a baseball faster than anyone alive. He was invented by writer George Plimpton, an
+- [Winkie the Pigeon: WW2 Hero Who Saved 4 Airmen](https://vmcreativepro.github.io/exhibitodd/true-odd-stories/winkie-pigeon-ww2-hero-saved-4-airmen/): In February 1942 a pigeon named Winkie flew home to Scotland soaked in oil, and her arrival helped the RAF locate a downed Beaufort crew in the North Sea. She r
+
+## Official Channels
+- [Youtube](https://www.youtube.com/@exhibitoddfiles)
+- [Instagram](https://www.instagram.com/exhibitoddfiles)
+- [Facebook](https://www.facebook.com/exhibitoddfiles)
+- [Tiktok](https://www.tiktok.com/@exhibitoddfiles)
