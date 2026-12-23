@@ -1,0 +1,15 @@
+---
+layout: null
+---
+# Exhibit Odd
+
+> Documented historical oddities, case files, court records, and animal stories with primary-source citations and full transcripts. Short-form video episodes (YouTube Shorts, Instagram Reels, Facebook Reels), each with a transcript, a source list and image credits on this site.
+
+Channels: YouTube https://www.youtube.com/@exhibitoddfiles · Instagram https://www.instagram.com/exhibitoddfiles · Facebook https://www.facebook.com/exhibitoddfiles
+
+## Episodes
+{% assign all = site.stories | sort: "date" | reverse %}{% for s in all %}- [{{ s.title }}]({{ s.url | absolute_url }}): {{ s.summary | strip_newlines | truncate: 160 }}
+{% endfor %}
+## Feeds
+- [RSS]({{ '/feed.xml' | absolute_url }})
+- [Sitemap]({{ '/sitemap.xml' | absolute_url }})

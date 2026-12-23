@@ -1,0 +1,21 @@
+url: "https://vmcreativepro.github.io"
+baseurl: "/exhibitodd"
+title: "Exhibit Odd"
+description: "Documented historical oddities, case files, court records, and animal stories with primary-source citations and full transcripts."
+lang: en
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+  - jekyll-feed
+collections:
+  stories:
+    output: true
+    permalink: /true-odd-stories/:name/
+defaults:
+  - scope: {path: "", type: "stories"}
+    values: {layout: story}
+feed:
+  collections:
+    stories:
+      path: "/feed.xml"
+exclude: [README.md]
