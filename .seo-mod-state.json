@@ -154,6 +154,13 @@
    "hash": "e15825059ebdb7dcaf6f034018ff03e811d2da7dd5d6039ca8b5b899953c3d6b",
    "first_seen": "2026-12-24T17:03:16Z",
    "updated_at": "2026-12-24T17:03:16Z"
+  },
+  "8IQLK28XTsY": {
+   "slug": "britain-skipped-11-days-september-1752",
+   "url": "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/britain-skipped-11-days-september-1752/",
+   "hash": "a967820b1965302c701f70ab9e64921d75b73490d3c5b9975d804b47748dcf3b",
+   "first_seen": "2026-12-24T20:55:09Z",
+   "updated_at": "2026-12-24T20:55:09Z"
   }
  },
  "skipped_thin": [],
@@ -179,9 +186,10 @@
   "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/b-singen-german-village-inside-switzerland/",
   "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/kaliningrad-russias-exclave-between-poland-lithuania/",
   "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/apollo-13-duct-tape-air-filter-fix/",
-  "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pale-blue-dot-voyager-1s-last-look-home/"
+  "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pale-blue-dot-voyager-1s-last-look-home/",
+  "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/britain-skipped-11-days-september-1752/"
  ],
- "last_sync": "2026-12-24T17:03:16Z",
+ "last_sync": "2026-12-24T20:55:09Z",
  "llms_added": 1,
  "cache": {
   "3WY8RAn0DGo": {
@@ -264,6 +272,33 @@
     "\"Temple Scroll\" (Public domain, Israel Museum), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Temple_Scroll.png",
     "\"Genesis 1 Dead Sea Scroll\" (CC0, KetefHinnomFan), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Genesis_1_Dead_Sea_Scroll.jpg",
     "\"Bedouin on the West Bank of the Jordan River\" (CC0, Obendorf), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Bedouin_on_the_West_Bank_of_the_Jordan_River.jpg"
+   ]
+  },
+  "8IQLK28XTsY": {
+   "id": "8IQLK28XTsY",
+   "title": "Why Britain Skipped 11 Days in September 1752",
+   "slug": "britain-skipped-11-days-september-1752",
+   "summary": "In 1752 Britain moved from September 2 straight to September 14 to fix its calendar. The famous riot story is mostly a myth, but the real aftermath is still on your tax forms.",
+   "body": "Britain went to bed on September second, seventeen fifty two, and woke up on the fourteenth.\n\nMost people picture mobs shouting for their eleven missing days back.\n\nHistorians can't find evidence of those riots. The slogan comes from a Hogarth satire, from around seventeen fifty five.\n\nNext, people figure Britain trailed Europe only slightly.\n\nCatholic Europe began switching in fifteen eighty two, so Britain arrived about a hundred seventy years late.\n\nThen: the legal year always began January first.\n\nThe legal year began March twenty fifth, so seventeen fifty one ran two hundred eighty two days.\n\nGeorge Washington was born on February eleventh, but after the switch celebrated on the twenty second.\n\nThe tax year shifted to keep its length; after another day in eighteen hundred, it still starts April sixth.\n\nTraditions mostly start as quiet repairs nobody planned, like a whole country going to sleep, and Britain went to bed on September second, seventeen fifty two.",
+   "source_citation": [
+    "Calendar (New Style) Act 1750 (24 Geo. 2 c. 23), Parliament of Great Britain",
+    "William Hogarth, An Election Entertainment (painted c. 1754, print 1755)",
+    "UK National Archives, background on the 1752 calendar change",
+    "Inter gravissimas, papal bull introducing the Gregorian calendar, 1582",
+    "Founders Online (US National Archives), George Washington's birthdate",
+    "UK Government / HMRC, background on why the tax year starts on April 6"
+   ],
+   "category": "Newyear Files",
+   "published_at": "2026-12-24T20:55:08Z",
+   "video_url": "https://www.youtube.com/watch?v=8IQLK28XTsY",
+   "image_url": "https://i.ytimg.com/vi/8IQLK28XTsY/hqdefault.jpg",
+   "credits": [
+    "\"Table of equivalent dates in the Julian and Gregorian calendars\" (Public domain, Nautical almanac offices of the United Kingdom and the United States), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Table_of_equivalent_dates_in_the_Julian_and_Gregorian_calendars.JPG",
+    "\"An Election Entertainment Plate I (BM Cc,2.182)\" (Public domain), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:An_Election_Entertainment_Plate_I_(BM_Cc,2.182).jpg",
+    "\"William Hogarth by William Hogarth\" (Public domain, William Hogarth), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:William_Hogarth_by_William_Hogarth.jpg",
+    "\"Inter gravissimas\" (Public domain, Gregorius XIII), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Inter_gravissimas.jpg",
+    "\"Lunario perpetuo\" (Public domain, Ottavio Beltrano), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Lunario_perpetuo.png",
+    "\"Gilbert Stuart Williamstown Portrait of George Washington\" (Public domain, Gilbert Stuart), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg"
    ]
   },
   "9hlEz3XO2uY": {
