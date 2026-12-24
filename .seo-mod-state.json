@@ -175,6 +175,13 @@
    "hash": "6d9a0ccb63733679cf90ffe6fa7c8f08a5b6e6a9cdebe748a692d06855a36d74",
    "first_seen": "2026-12-24T23:15:49Z",
    "updated_at": "2026-12-24T23:15:49Z"
+  },
+  "csE1-6WYW40": {
+   "slug": "pig-war-1859-pig-1872-ruling",
+   "url": "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pig-war-1859-pig-1872-ruling/",
+   "hash": "66a41b41160c0e9d146876f3da18dcadced7d2e4fc9aa54745d992dc33d3b1f6",
+   "first_seen": "2026-12-24T23:23:47Z",
+   "updated_at": "2026-12-24T23:23:47Z"
   }
  },
  "skipped_thin": [],
@@ -203,9 +210,10 @@
   "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pale-blue-dot-voyager-1s-last-look-home/",
   "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/britain-skipped-11-days-september-1752/",
   "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/macys-first-thanksgiving-parade-christmas-parade/",
-  "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/wojtek-bear-polish-armys-corporal/"
+  "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/wojtek-bear-polish-armys-corporal/",
+  "https://vmcreativepro.github.io/exhibitodd/true-odd-stories/pig-war-1859-pig-1872-ruling/"
  ],
- "last_sync": "2026-12-24T23:15:49Z",
+ "last_sync": "2026-12-24T23:23:47Z",
  "llms_added": 1,
  "cache": {
   "3WY8RAn0DGo": {
@@ -504,6 +512,33 @@
     "\"Opening day of the Tacoma Narrows Bridge, Tacoma, Washington\" (Public domain, University of Washington Libraries Digital Collections), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Opening_day_of_the_Tacoma_Narrows_Bridge,_Tacoma,_Washington.jpg",
     "\"Tacoma Narrows Bridge from Narrows Park\" (CC BY 4.0, PinchyCC), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Tacoma_Narrows_Bridge_from_Narrows_Park.jpg",
     "\"Cincinnati-roebling-suspension-bridge\" (Public domain, Derek Jensen (Tysto)), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Cincinnati-roebling-suspension-bridge.jpg"
+   ]
+  },
+  "csE1-6WYW40": {
+   "id": "csE1-6WYW40",
+   "title": "The Pig War: 1859 Pig, 1872 Ruling",
+   "slug": "pig-war-1859-pig-1872-ruling",
+   "summary": "In 1859 an American farmer shot a pig on San Juan Island, and the US and Britain ended up with soldiers and warships facing each other over it. The border dispute behind it was settled in 1872 by the German emperor, acting as arbitrator.",
+   "body": "A farmer shot one pig, and two nations nearly went to war over it.\n\nAn eighteen forty-six treaty put the border in the channel, and the islands sat between two channels.\n\nThe farmer offered ten dollars for the pig, and its owner reportedly wanted a hundred.\n\nThe British threatened to arrest the farmer, so American soldiers landed on the island, sixty-six of them at first.\n\nThe British sent warships carrying about two thousand men, against a much smaller American camp.\n\nThe British admiral refused to fight over a pig, so both sides kept troops on the island for twelve years.\n\nIn eighteen seventy-two the two countries had the German emperor arbitrate, and he sided with the Americans.\n\nThe award put the border in Haro Strait, so the islands became American and the British troops left.\n\nThrough all of it the pig stayed the only casualty, and nobody asked it for a statement.\n\nArbitrators rarely rule on the anger itself, only on the bigger question hiding behind it, and a farmer shot one pig.",
+   "source_citation": [
+    "Oregon Treaty, 1846",
+    "Treaty of Washington, 1871",
+    "San Juan Arbitration award of Kaiser Wilhelm I, 1872",
+    "US National Park Service, San Juan Island National Historical Park (Pig War history)",
+    "Encyclopaedia Britannica, 'Pig War'"
+   ],
+   "category": "Court Files",
+   "published_at": "2026-12-24T23:23:47Z",
+   "video_url": "https://www.youtube.com/watch?v=csE1-6WYW40",
+   "image_url": "https://i.ytimg.com/vi/csE1-6WYW40/hqdefault.jpg",
+   "credits": [
+    "\"Sow with piglet\" (Public domain, Scott Bauer, USDA), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sow_with_piglet.jpg",
+    "\"Oregon Treaty - DPLA - d5c3b6b9f7a4863b56ec0d08f7659449 (page 9)\" (Public domain, U.S. Government. 3/4/1789), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Oregon_Treaty_-_DPLA_-_d5c3b6b9f7a4863b56ec0d08f7659449_(page_9).jpg",
+    "\"28th infantry regiment 1852 (NYPL b14896507-90563)\" (Public domain, Scan by NYPL), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:28th_infantry_regiment_1852_(NYPL_b14896507-90563).jpg",
+    "\"British troops evacuate San Juan Island, Washington Terr, 1872 - Restored\" (Public domain, Unknown authorUnknown author), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:British_troops_evacuate_San_Juan_Island,_Washington_Terr,_1872_-_Restored.jpg",
+    "\"1879 Buelow Kaiser Wilhelm I anagoria\" (Public domain, Paul Bülow), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:1879_Buelow_Kaiser_Wilhelm_I_anagoria.JPG",
+    "\"Sunrise Over Haro Strait 050115 1 (16727609193)\" (CC BY 2.0, Mick Hall from Saanich BC, Canada), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Sunrise_Over_Haro_Strait_050115_1_(16727609193).jpg",
+    "\"Legal Gavel (27571702173)\" (CC BY 2.0, Blogtrepreneur), Wikimedia Commons: https://commons.wikimedia.org/wiki/File:Legal_Gavel_(27571702173).jpg"
    ]
   },
   "dcqQYlLbZlc": {
